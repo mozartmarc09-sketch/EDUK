@@ -1,0 +1,396 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fb;
+}
+
+
+/* ================= HEADER ================= */
+
+header {
+
+    background-color: #0b3d91;
+
+    padding: 15px 50px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+.logo-area {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.logo-area img {
+
+    width: 55px;
+
+    height: 55px;
+
+    object-fit: contain;
+
+}
+
+
+.logo-area h1 {
+
+    color: white;
+
+    font-size: 32px;
+
+    margin: 0;
+
+}
+
+
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin-left: 25px;
+
+    font-size: 18px;
+
+}
+
+
+/* ================= BANNIERES ================= */
+
+
+.home-banner,
+.about-banner,
+.formation-banner {
+
+
+    height: 550px;
+
+    background-size: cover;
+
+    background-position: center;
+
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+}
+
+
+
+.home-banner {
+
+background-image:
+
+linear-gradient(rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)),
+
+url("https://images.unsplash.com/photo-1523240795612-9a054b0db644");
+
+}
+
+
+
+.about-banner {
+
+background-image:
+
+linear-gradient(rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)),
+
+url("https://images.unsplash.com/photo-1521737711867-e3b97375f902");
+
+}
+
+
+
+.formation-banner {
+
+background-image:
+
+linear-gradient(rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)),
+
+url("https://images.unsplash.com/photo-1523240795612-9a054b0db644");
+
+}
+
+
+
+.banner-content {
+
+    color: white;
+
+    max-width: 850px;
+
+}
+
+
+.banner-content h2 {
+
+    font-size: 55px;
+
+}
+
+
+.banner-content p {
+
+    font-size: 23px;
+
+    line-height: 1.5;
+
+}
+
+
+/* ================= FORMATIONS ================= */
+
+
+.formation-intro {
+
+    text-align:center;
+
+    background:white;
+
+    padding:50px 20px;
+
+}
+
+
+.formation-intro h2 {
+
+    color:#0b3d91;
+
+    font-size:40px;
+
+}
+
+
+
+.formations-container {
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+    padding:50px;
+
+}
+
+
+
+.formation-card {
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+    text-align:center;
+
+}
+
+
+.formation-card img {
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:cover;
+
+}
+
+
+.formation-card h3 {
+
+    color:#0b3d91;
+
+    font-size:25px;
+
+}
+
+
+
+.formation-card p {
+
+    padding:0 20px;
+
+    color:#555;
+
+    line-height:1.5;
+
+}
+
+
+/* ================= CARTES ACCUEIL / A PROPOS ================= */
+
+
+.advantages,
+.about-content {
+
+    padding:60px 20px;
+
+    text-align:center;
+
+}
+
+
+
+.advantage-card,
+.about-card {
+
+    display:inline-block;
+
+    background:white;
+
+    width:280px;
+
+    padding:30px;
+
+    margin:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+
+
+.advantage-card h3,
+.about-card h3 {
+
+    color:#0b3d91;
+
+}
+
+
+
+/* ================= BOUTONS ================= */
+
+
+button {
+
+    background-color:#0b3d91;
+
+    color:white;
+
+    border:none;
+
+    padding:13px 30px;
+
+    border-radius:8px;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+}
+
+
+button:hover {
+
+    background-color:#06275d;
+
+}
+
+
+
+/* ================= FOOTER ================= */
+
+
+footer {
+
+    background-color:#06275d;
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+    margin-top:40px;
+
+}
+
+
+
+footer h2 {
+
+    font-size:32px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+footer p {
+
+    font-size:18px;
+
+}
+
+
+
+.footer-links {
+
+    margin:25px 0;
+
+}
+
+
+
+.footer-links a {
+
+    color:white;
+
+    text-decoration:none;
+
+    margin:0 15px;
+
+}
+
+
+
+.footer-links a:hover {
+
+    text-decoration:underline;
+
+}
+
+
+
+.footer-bottom {
+
+    border-top:1px solid rgba(255,255,255,0.3);
+
+    padding-top:15px;
+
+    margin-top:20px;
+
+}
